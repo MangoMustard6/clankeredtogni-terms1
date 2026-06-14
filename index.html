@@ -5,115 +5,168 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terms of Service</title>
 
-<!-- Human-like font -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
+:root {
+    --text: #1f2328;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --bg: #ffffff;
+    --page: #f6f7fb;
+}
+
 body {
     margin: 0;
     font-family: "Inter", system-ui, -apple-system, sans-serif;
-    background: #f6f7fb;
-    color: #1f2328;
+    background: var(--page);
+    color: var(--text);
 }
 
-header {
-    background: #ffffff;
+/* Top bar */
+.topbar {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+}
+
+.topbar-inner {
+    max-width: 900px;
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.nav a {
+    margin-left: 16px;
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: var(--text);
+}
+
+/* Layout */
+.container {
+    max-width: 900px;
+    margin: auto;
     padding: 50px 20px;
-    text-align: center;
-    border-bottom: 1px solid #e5e7eb;
 }
 
-header h1 {
-    margin: 0;
+/* Header */
+h1 {
     font-size: 34px;
     font-weight: 600;
+    margin-bottom: 8px;
 }
 
-header p {
-    margin-top: 8px;
-    color: #6b7280;
+.subtitle {
+    color: var(--muted);
+    margin-bottom: 40px;
+    font-size: 14px;
 }
 
-.container {
-    max-width: 850px;
-    margin: auto;
-    padding: 30px 20px;
+/* Sections */
+.section {
+    margin-bottom: 32px;
 }
 
-.card {
-    background: #ffffff;
-    padding: 22px;
-    border-radius: 12px;
-    margin-bottom: 16px;
-    border: 1px solid #e5e7eb;
-    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
-}
-
-h2 {
-    font-size: 18px;
+.section h2 {
+    font-size: 16px;
+    font-weight: 600;
     margin-bottom: 10px;
-    color: #111827;
 }
 
-p {
-    line-height: 1.6;
-    color: #4b5563;
-    font-size: 15px;
+.section p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #374151;
 }
 
+/* Footer */
 footer {
+    border-top: 1px solid var(--border);
+    margin-top: 60px;
+    padding: 20px;
     text-align: center;
-    padding: 30px;
-    color: #9ca3af;
-    font-size: 13px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* subtle divider */
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 30px 0;
 }
 </style>
-
 </head>
+
 <body>
 
-<header>
-    <h1>Terms of Service</h1>
-    <p>Last updated: June 2026</p>
-</header>
+<div class="topbar">
+    <div class="topbar-inner">
+        <div class="brand">ClankeredTogni Bot</div>
+        <div class="nav">
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</div>
 
 <div class="container">
 
-<div class="card">
-<h2>1. Agreement</h2>
-<p>By using this bot or service, you agree to follow these Terms and any applicable server rules.</p>
+<h1>Terms of Service</h1>
+<div class="subtitle">Last updated: June 2026</div>
+
+<div class="section">
+<h2>1. Acceptance of Terms</h2>
+<p>By using this bot or service, you agree to these Terms of Service and any applicable server rules. If you do not agree, you should discontinue use immediately.</p>
 </div>
 
-<div class="card">
-<h2>2. Proper Use</h2>
-<p>You agree not to abuse, spam, or attempt to exploit or damage the bot or its features.</p>
+<div class="section">
+<h2>2. Use of the Service</h2>
+<p>You agree not to abuse, spam, exploit, or interfere with the normal operation of the bot. The service must be used in a fair and respectful manner.</p>
 </div>
 
-<div class="card">
-<h2>3. Data</h2>
-<p>This bot may store basic data such as user IDs and server settings only to function properly. No sensitive personal data is collected.</p>
+<div class="section">
+<h2>3. Data Handling</h2>
+<p>The bot may store limited data such as user IDs, server IDs, and configuration settings required for functionality. No sensitive personal data is intentionally collected.</p>
 </div>
 
-<div class="card">
-<h2>4. Service Changes</h2>
-<p>The service may change, update, or stop at any time without prior notice.</p>
+<div class="section">
+<h2>4. Availability</h2>
+<p>The service is provided “as is” and may be modified, suspended, or discontinued at any time without notice.</p>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>5. Updates to Terms</h2>
-<p>These Terms may be updated periodically. Continued use means you accept any changes.</p>
+<p>We may update these Terms at any time. Continued use of the service after changes means you accept the updated Terms.</p>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>6. Contact</h2>
-<p>If you have questions, contact the developer via Discord or GitHub.</p>
+<p>For questions or concerns, please contact the developer through Discord or GitHub.</p>
 </div>
 
-</div>
+<hr>
 
 <footer>
-© 2026 All rights reserved.
+© 2026 ClankeredTogni Bot. All rights reserved.
 </footer>
+
+</div>
 
 </body>
 </html>
